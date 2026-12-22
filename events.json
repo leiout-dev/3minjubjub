@@ -1,0 +1,282 @@
+{
+  "version": 1,
+  "dataDate": "2026-12-22",
+  "updatedAt": "2026-12-22T09:30:00+09:00",
+  "events": [
+    {
+      "id": "itstat_261222",
+      "host": "정보통신정책연구원",
+      "kind": "설문",
+      "title": "2026년 ICT 통계포털(ITSTAT) 이용자 만족도 조사",
+      "prize": "커피 기프티콘",
+      "winners": "120명 추첨",
+      "deadline": "2026-12-22",
+      "deadlineTime": "23:59",
+      "minutes": 3,
+      "tags": [
+        "coffee"
+      ],
+      "isFirstCome": false,
+      "url": "https://www.itstat.go.kr/itstat/kor/svy/SurveyDetail.html",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 안내를 확인하고 설문에 답하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "donghak_261225",
+      "host": "동학농민혁명기념재단",
+      "kind": "퀴즈",
+      "title": "12월 홈페이지 퀴즈 이벤트",
+      "prize": "네이버페이 상품권 1만원권",
+      "winners": "30명 추첨",
+      "deadline": "2026-12-25",
+      "deadlineTime": "23:59",
+      "minutes": 2,
+      "tags": [
+        "pay"
+      ],
+      "isFirstCome": false,
+      "url": "https://www.1894.or.kr/main/?menu=346&mode=write&no=23",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "incheon_regen_261226",
+      "host": "인천광역시 도시재생지원센터",
+      "kind": "설문",
+      "title": "2026 홈페이지 이용자 만족도 조사",
+      "prize": "메가커피 아메리카노 기프티콘",
+      "winners": "참여자 전원 · 소진 시 조기 마감",
+      "deadline": "2026-12-26",
+      "deadlineTime": "23:59",
+      "minutes": 3,
+      "tags": [
+        "coffee"
+      ],
+      "isFirstCome": true,
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdzwkwUrIJh2NfisZKHkHhlDrXH4zSYcRmJUzfjItnSk8-xfQ/viewform",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 안내를 확인하고 설문에 답하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "airkorea_261231",
+      "host": "한국환경공단 에어코리아",
+      "kind": "설문",
+      "title": "2026년 에어코리아 고객만족도 조사",
+      "prize": "GS25 모바일 금액권 5,000원권",
+      "winners": "200명 추첨",
+      "deadline": "2026-12-31",
+      "deadlineTime": "23:59",
+      "minutes": 3,
+      "tags": [
+        "pay"
+      ],
+      "isFirstCome": false,
+      "url": "https://www.airkorea.or.kr/web/eventPopup",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 안내를 확인하고 설문에 답하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "korail_best_261231",
+      "host": "한국철도공사(코레일)",
+      "kind": "투표",
+      "title": "2026 코레일 베스트 서비스 국민투표",
+      "prize": "아메리카노 기프티콘",
+      "winners": "500명 추첨",
+      "deadline": "2026-12-31",
+      "deadlineTime": "14:00",
+      "minutes": 3,
+      "tags": [
+        "coffee"
+      ],
+      "isFirstCome": false,
+      "url": "https://form.naver.com/response/1sMoU0ZbSt3",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 원하는 항목을 골라 투표하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "kepco_quiz_261231",
+      "host": "한국전력공사",
+      "kind": "퀴즈",
+      "title": "「전력을 다해 맞혀라! 전력퀴즈」 2차 — 3문항",
+      "prize": "투썸플레이스 아메리카노",
+      "winners": "100명 추첨",
+      "deadline": "2026-12-31",
+      "deadlineTime": "23:59",
+      "minutes": 3,
+      "tags": [
+        "coffee"
+      ],
+      "isFirstCome": false,
+      "url": "https://kepcoquiz.kr/",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "incheon_design_261223",
+      "host": "인천광역시",
+      "kind": "설문",
+      "title": "인천시 공공디자인 시민 설문조사 (인천시민·인천 생활인구 대상)",
+      "prize": "커피 쿠폰 5,000원 상당",
+      "winners": "100명 추첨",
+      "deadline": "2026-12-23",
+      "deadlineTime": "23:59",
+      "minutes": 3,
+      "tags": [
+        "coffee"
+      ],
+      "isFirstCome": false,
+      "url": "https://form.naver.com/response/DV4mC0KzNFe",
+      "eligibility": "인천시민·인천 생활인구 대상",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 안내를 확인하고 설문에 답하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "nps_ox_261225",
+      "host": "국민연금공단",
+      "kind": "퀴즈",
+      "title": "웹진 〈내 곁에 국민연금〉 206호 OX 퀴즈",
+      "prize": "편의점 기프티콘",
+      "winners": "15명 추첨",
+      "deadline": "2026-12-25",
+      "deadlineTime": "23:30",
+      "minutes": 2,
+      "tags": [
+        "coffee"
+      ],
+      "isFirstCome": false,
+      "url": "https://form.naver.com/response/GPydxAZDVPH",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "moe_facility_261226",
+      "host": "교육부",
+      "kind": "설문",
+      "title": "2026년도 교육시설 이용자 만족도 조사 (대학생·교직원 대상)",
+      "prize": "모바일 기프티콘",
+      "winners": "1,000명 추첨",
+      "deadline": "2026-12-26",
+      "deadlineTime": "23:59",
+      "minutes": 2,
+      "tags": [
+        "coffee"
+      ],
+      "isFirstCome": false,
+      "url": "https://forms.gle/TDAKVjyeWMfMhgnXA",
+      "eligibility": "대학생·교직원 대상",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 안내를 확인하고 설문에 답하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "namuk_survey_261231",
+      "host": "국립농업박물관",
+      "kind": "설문",
+      "title": "2026년 문화상품 공모전 선정작 선호도 조사",
+      "prize": "펜슬 파우치",
+      "winners": "50명 추첨",
+      "deadline": "2026-12-31",
+      "deadlineTime": "18:00",
+      "minutes": 3,
+      "tags": [],
+      "isFirstCome": false,
+      "url": "https://form.naver.com/response/HGXHQpO0R8Z",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 안내를 확인하고 설문에 답하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "krc_quiz_261231",
+      "host": "한국농어촌공사",
+      "kind": "퀴즈",
+      "title": "웹진 〈흙사랑 물사랑〉 11+12월호 독자마당 퀴즈",
+      "prize": "배달의민족 5만원권·투썸플레이스 5천원권",
+      "winners": "2명·20명 추첨",
+      "deadline": "2026-12-31",
+      "deadlineTime": "23:59",
+      "minutes": 2,
+      "tags": [
+        "pay",
+        "coffee"
+      ],
+      "isFirstCome": false,
+      "url": "https://forms.gle/uqd2c3nm3zk1VjXx5",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "kwdi_quiz_261231",
+      "host": "한국여성정책연구원",
+      "kind": "퀴즈",
+      "title": "성인지통계 12월 퀴즈 이벤트",
+      "prize": "모바일 문화상품권 5,000원 상당",
+      "winners": "30명 추첨",
+      "deadline": "2026-12-31",
+      "deadlineTime": "23:59",
+      "minutes": 2,
+      "tags": [
+        "pay"
+      ],
+      "isFirstCome": false,
+      "url": "https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html?menuId=2005104&rootId=2005000",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
+      "aiSummary": true
+    }
+  ]
+}

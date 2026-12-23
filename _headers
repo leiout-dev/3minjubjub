@@ -1,3 +1,6 @@
 /events.json
   Access-Control-Allow-Origin: *
   Cache-Control: no-cache
+/lotto.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: no-cache

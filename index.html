@@ -225,17 +225,11 @@
 <script>
 (function(){
   "use strict";
-  /* 데이터 기준일: 2026-12-22 확인. 마감일(deadline)은 실제 날짜이며,
+  /* 데이터 기준일: 2026-12-23 확인. 마감일(deadline)은 실제 날짜이며,
      날짜가 지나면 자동으로 '마감 지난 이벤트'로 내려갑니다.
      링크는 주최 측 공식 응모 페이지·응모 폼 직행만 싣습니다. */
-  var DATA_DATE = "2026-12-22";
+  var DATA_DATE = "2026-12-23";
   var DEALS = [
-    { id:"itstat_261222", host:"정보통신정책연구원", kind:"설문",
-      title:"2026년 ICT 통계포털(ITSTAT) 이용자 만족도 조사",
-      prize:"커피 기프티콘", winners:"120명 추첨",
-      deadline:"2026-12-22", deadlineTime:"23:59", minutes:3, tags:["coffee"],
-      isFirstCome:false,
-      url:"https://www.itstat.go.kr/itstat/kor/svy/SurveyDetail.html" },
     { id:"donghak_261225", host:"동학농민혁명기념재단", kind:"퀴즈",
       title:"12월 홈페이지 퀴즈 이벤트",
       prize:"네이버페이 상품권 1만원권", winners:"30명 추첨",
@@ -293,7 +287,7 @@
     { id:"krc_quiz_261231", host:"한국농어촌공사", kind:"퀴즈",
       title:"웹진 〈흙사랑 물사랑〉 11+12월호 독자마당 퀴즈",
       prize:"배달의민족 5만원권·투썸플레이스 5천원권", winners:"2명·20명 추첨",
-      deadline:"2026-12-31", deadlineTime:"23:59", minutes:2, tags:["pay","coffee"],
+      deadline:"2026-12-31", deadlineTime:"23:59", minutes:2, tags:["pay", "coffee"],
       isFirstCome:false,
       url:"https://forms.gle/uqd2c3nm3zk1VjXx5" },
     { id:"kwdi_quiz_261231", host:"한국여성정책연구원", kind:"퀴즈",
@@ -301,7 +295,19 @@
       prize:"모바일 문화상품권 5,000원 상당", winners:"30명 추첨",
       deadline:"2026-12-31", deadlineTime:"23:59", minutes:2, tags:["pay"],
       isFirstCome:false,
-      url:"https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html?menuId=2005104&rootId=2005000" }
+      url:"https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html?menuId=2005104&rootId=2005000" },
+    { id:"policyk_261223", host:"문화체육관광부", kind:"투표",
+      title:"2026 내가 뽑은 정책소통 K 4분기 국민심사",
+      prize:"아이스 아메리카노·갤럭시 워치9", winners:"700명·1명 이상 추첨",
+      deadline:"2026-12-23", deadlineTime:"23:59", minutes:3, tags:["coffee"],
+      isFirstCome:false,
+      url:"https://www.xn--k-9x4fi1oswe54h.com" },
+    { id:"gjkimkoo_261231", host:"광주백범기념관", kind:"퀴즈",
+      title:"12월 이달의 나라사랑 퀴즈",
+      prize:"모바일 문화상품권 5,000원권", winners:"10명 추첨",
+      deadline:"2026-12-31", deadlineTime:"12:00", minutes:2, tags:["pay"],
+      isFirstCome:false,
+      url:"https://gjkimkoo.or.kr/bbs/board.php?bo_table=4sub1&wr_id=363" }
   ];
 
   var AD = {

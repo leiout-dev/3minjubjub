@@ -1,8 +1,146 @@
 {
   "version": 1,
-  "dataDate": "2026-12-23",
-  "updatedAt": "2026-12-23T09:36:00+09:00",
+  "dataDate": "2026-12-24",
+  "updatedAt": "2026-12-24T09:40:00+09:00",
   "events": [
+    {
+      "id": "mpb_mvp_261224",
+      "host": "기획예산처",
+      "kind": "투표",
+      "title": "2026 국민의 선택 — 기획예산처 정책 MVP 국민투표",
+      "prize": "2만원 상당 기프티콘",
+      "winners": "100명 추첨",
+      "deadline": "2026-12-24",
+      "deadlineTime": "23:59",
+      "minutes": 3,
+      "tags": [
+        "pay"
+      ],
+      "isFirstCome": false,
+      "url": "https://mpb.opentest.kr/",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 원하는 항목을 골라 투표하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "seoul_creative_261224",
+      "host": "서울특별시",
+      "kind": "투표",
+      "title": "2026 창의실행 온라인 사전투표 (서울시민 대상)",
+      "prize": "모바일 상품권",
+      "winners": "100명 추첨",
+      "deadline": "2026-12-24",
+      "deadlineTime": "12:00",
+      "minutes": 3,
+      "tags": [
+        "pay"
+      ],
+      "isFirstCome": false,
+      "url": "https://mvoting.seoul.go.kr/100318",
+      "eligibility": "서울시민 대상",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 원하는 항목을 골라 투표하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "gugak_dict_261227",
+      "host": "국립국악원",
+      "kind": "퀴즈",
+      "title": "국악사전 인물편 공개 기념 이벤트 — 나와 초성이 같은 국악인 찾기",
+      "prize": "커피 기프티콘",
+      "winners": "50명 추첨",
+      "deadline": "2026-12-27",
+      "deadlineTime": "23:59",
+      "minutes": 3,
+      "tags": [
+        "coffee"
+      ],
+      "isFirstCome": false,
+      "url": "https://www.gugak.go.kr/site/program/board/basicboard/view?boardid=49340&boardtypeid=58&lang=ko&menuid=001005006001&pagesize=10",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "uniplus_261231",
+      "host": "통일플러스센터",
+      "kind": "설문",
+      "title": "통일플러스센터 홈페이지 2026년도 만족도 설문조사",
+      "prize": "스타벅스 아메리카노(Tall) 모바일 상품권",
+      "winners": "50명 추첨",
+      "deadline": "2026-12-31",
+      "deadlineTime": "23:59",
+      "minutes": 3,
+      "tags": [
+        "coffee"
+      ],
+      "isFirstCome": false,
+      "url": "https://naver.me/FRoJwSZS",
+      "eligibility": "통일플러스센터 홈페이지 방문자 대상",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 안내를 확인하고 설문에 답하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "nabo_quiz_261231",
+      "host": "국회예산정책처",
+      "kind": "퀴즈",
+      "title": "12월 재정퀴즈 — 1문항",
+      "prize": "모바일 커피쿠폰",
+      "winners": "정답자 중 추첨",
+      "deadline": "2026-12-31",
+      "deadlineTime": "23:59",
+      "minutes": 2,
+      "tags": [
+        "coffee"
+      ],
+      "isFirstCome": false,
+      "url": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "tongsang_quiz_261231",
+      "host": "산업통상부 월간 통상",
+      "kind": "퀴즈",
+      "title": "월간 [통상] 12월 퀴즈 이벤트",
+      "prize": "커피 기프티콘",
+      "winners": "10명 추첨",
+      "deadline": "2026-12-31",
+      "deadlineTime": "23:59",
+      "minutes": 3,
+      "tags": [
+        "coffee"
+      ],
+      "isFirstCome": false,
+      "url": "https://forms.gle/XLTfK7MViU1tvqmx5",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
     {
       "id": "donghak_261225",
       "host": "동학농민혁명기념재단",
@@ -119,29 +257,6 @@
       "aiSummary": true
     },
     {
-      "id": "incheon_design_261223",
-      "host": "인천광역시",
-      "kind": "설문",
-      "title": "인천시 공공디자인 시민 설문조사 (인천시민·인천 생활인구 대상)",
-      "prize": "커피 쿠폰 5,000원 상당",
-      "winners": "100명 추첨",
-      "deadline": "2026-12-23",
-      "deadlineTime": "23:59",
-      "minutes": 3,
-      "tags": [
-        "coffee"
-      ],
-      "isFirstCome": false,
-      "url": "https://form.naver.com/response/DV4mC0KzNFe",
-      "eligibility": "인천시민·인천 생활인구 대상",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 페이지에서 안내를 확인하고 설문에 답하면 참여가 완료돼요.",
-      "aiSummary": true
-    },
-    {
       "id": "nps_ox_261225",
       "host": "국민연금공단",
       "kind": "퀴즈",
@@ -253,29 +368,6 @@
         "앱 설치 없음"
       ],
       "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
-      "aiSummary": true
-    },
-    {
-      "id": "policyk_261223",
-      "host": "문화체육관광부",
-      "kind": "투표",
-      "title": "2026 내가 뽑은 정책소통 K 4분기 국민심사",
-      "prize": "아이스 아메리카노·갤럭시 워치9",
-      "winners": "700명·1명 이상 추첨",
-      "deadline": "2026-12-23",
-      "deadlineTime": "23:59",
-      "minutes": 3,
-      "tags": [
-        "coffee"
-      ],
-      "isFirstCome": false,
-      "url": "https://www.xn--k-9x4fi1oswe54h.com",
-      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
-      "howTo": "공식 페이지에서 장관급·차관급 부문 각 1개를 선택해 제출하면 참여가 완료돼요.",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
       "aiSummary": true
     },
     {

@@ -1,54 +1,8 @@
 {
   "version": 1,
-  "dataDate": "2026-12-24",
-  "updatedAt": "2026-12-24T09:40:00+09:00",
+  "dataDate": "2026-12-25",
+  "updatedAt": "2026-12-25T09:40:00+09:00",
   "events": [
-    {
-      "id": "mpb_mvp_261224",
-      "host": "기획예산처",
-      "kind": "투표",
-      "title": "2026 국민의 선택 — 기획예산처 정책 MVP 국민투표",
-      "prize": "2만원 상당 기프티콘",
-      "winners": "100명 추첨",
-      "deadline": "2026-12-24",
-      "deadlineTime": "23:59",
-      "minutes": 3,
-      "tags": [
-        "pay"
-      ],
-      "isFirstCome": false,
-      "url": "https://mpb.opentest.kr/",
-      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 페이지에서 원하는 항목을 골라 투표하면 참여가 완료돼요.",
-      "aiSummary": true
-    },
-    {
-      "id": "seoul_creative_261224",
-      "host": "서울특별시",
-      "kind": "투표",
-      "title": "2026 창의실행 온라인 사전투표 (서울시민 대상)",
-      "prize": "모바일 상품권",
-      "winners": "100명 추첨",
-      "deadline": "2026-12-24",
-      "deadlineTime": "12:00",
-      "minutes": 3,
-      "tags": [
-        "pay"
-      ],
-      "isFirstCome": false,
-      "url": "https://mvoting.seoul.go.kr/100318",
-      "eligibility": "서울시민 대상",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 페이지에서 원하는 항목을 골라 투표하면 참여가 완료돼요.",
-      "aiSummary": true
-    },
     {
       "id": "gugak_dict_261227",
       "host": "국립국악원",

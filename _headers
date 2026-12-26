@@ -4,3 +4,6 @@
 /lotto.json
   Access-Control-Allow-Origin: *
   Cache-Control: no-cache
+/nopo/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600

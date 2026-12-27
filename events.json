@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "dataDate": "2026-12-26",
-  "updatedAt": "2026-12-26T09:43:00+09:00",
+  "dataDate": "2026-12-27",
+  "updatedAt": "2026-12-27T09:45:31+09:00",
   "events": [
     {
       "id": "gugak_dict_261227",
@@ -119,29 +119,6 @@
       "aiSummary": true
     },
     {
-      "id": "incheon_regen_261226",
-      "host": "인천광역시 도시재생지원센터",
-      "kind": "설문",
-      "title": "2026 홈페이지 이용자 만족도 조사",
-      "prize": "메가커피 아메리카노 기프티콘",
-      "winners": "참여자 전원 · 소진 시 조기 마감",
-      "deadline": "2026-12-26",
-      "deadlineTime": "23:59",
-      "minutes": 3,
-      "tags": [
-        "coffee"
-      ],
-      "isFirstCome": true,
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdzwkwUrIJh2NfisZKHkHhlDrXH4zSYcRmJUzfjItnSk8-xfQ/viewform",
-      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 페이지에서 안내를 확인하고 설문에 답하면 참여가 완료돼요.",
-      "aiSummary": true
-    },
-    {
       "id": "airkorea_261231",
       "host": "한국환경공단 에어코리아",
       "kind": "설문",
@@ -208,29 +185,6 @@
         "앱 설치 없음"
       ],
       "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
-      "aiSummary": true
-    },
-    {
-      "id": "moe_facility_261226",
-      "host": "교육부",
-      "kind": "설문",
-      "title": "2026년도 교육시설 이용자 만족도 조사 (대학생·교직원 대상)",
-      "prize": "모바일 기프티콘",
-      "winners": "1,000명 추첨",
-      "deadline": "2026-12-26",
-      "deadlineTime": "23:59",
-      "minutes": 2,
-      "tags": [
-        "coffee"
-      ],
-      "isFirstCome": false,
-      "url": "https://forms.gle/TDAKVjyeWMfMhgnXA",
-      "eligibility": "대학생·교직원 대상",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 페이지에서 안내를 확인하고 설문에 답하면 참여가 완료돼요.",
       "aiSummary": true
     },
     {
@@ -368,6 +322,94 @@
         "앱 설치 없음"
       ],
       "howTo": "공식 페이지에서 코너를 골라 미션을 풀고 제출하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "ace_ai_quiz_261231",
+      "host": "한국투자신탁운용 ACE ETF",
+      "kind": "퀴즈",
+      "title": "ACE 미국AI TOP6 Plus 초성 퀴즈 이벤트 — 1문항",
+      "prize": "투썸플레이스 망고생 케이크·애플망고주스R+아메리카노R",
+      "winners": "정답자 중 100명 추첨",
+      "deadline": "2026-12-31",
+      "deadlineTime": "23:59",
+      "minutes": 2,
+      "tags": [
+        "coffee"
+      ],
+      "isFirstCome": false,
+      "url": "https://www.aceetf.co.kr/cs/notice/7544",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "happyedu_winter_261231",
+      "host": "교육부 행복한교육",
+      "kind": "퀴즈",
+      "title": "행복한교육 2026년 겨울호 이벤트 — 빈칸 퀴즈 1문항",
+      "prize": "모바일 상품권",
+      "winners": "정답자 중 추첨",
+      "deadline": "2026-12-31",
+      "deadlineTime": "23:59",
+      "minutes": 2,
+      "tags": [
+        "pay"
+      ],
+      "isFirstCome": false,
+      "url": "https://happyedu.moe.go.kr/happy/bbs/selectBoardArticleInfo.do?bbsId=BBSMSTR_000000005200&nttId=14918",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "cheonan_heung_name_270104",
+      "host": "천안흥타령관(천안박물관)",
+      "kind": "응모",
+      "title": "천안흥타령관 캐릭터 이름 짓기 이벤트",
+      "prize": "갤럭시 버즈3 FE·배스킨라빈스 싱글레귤러",
+      "winners": "선정작 1명·참가상 20명",
+      "deadline": "2027-01-04",
+      "deadlineTime": "23:59",
+      "minutes": 3,
+      "tags": [],
+      "isFirstCome": false,
+      "url": "https://form.naver.com/response/8CLfitHlb5c",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 안내를 확인하고 응모하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "hangeul_news_quiz_270104",
+      "host": "국립한글박물관",
+      "kind": "퀴즈",
+      "title": "웹진 〈한박웃음〉 12월호 참여하기 ① — 소식지 읽고 정답 맞히기",
+      "prize": "소정의 선물",
+      "winners": "추첨",
+      "deadline": "2027-01-04",
+      "deadlineTime": "23:59",
+      "minutes": 2,
+      "tags": [],
+      "isFirstCome": false,
+      "url": "https://www.hangeul.go.kr/webzine/202612/sub3_1.html",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
       "aiSummary": true
     }
   ]

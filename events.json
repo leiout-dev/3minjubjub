@@ -1,31 +1,8 @@
 {
   "version": 1,
-  "dataDate": "2026-12-30",
-  "updatedAt": "2026-12-30T09:35:20+09:00",
+  "dataDate": "2026-12-31",
+  "updatedAt": "2026-12-31T09:37:30+09:00",
   "events": [
-    {
-      "id": "cwma_quiz_261230",
-      "host": "건설근로자공제회",
-      "kind": "퀴즈",
-      "title": "건설근로자공제회와 함께하는 겨울철 낱말 퀴즈이벤트 — 8문항",
-      "prize": "기프티콘",
-      "winners": "참여자 중 추첨 (인원 미공지)",
-      "deadline": "2026-12-30",
-      "deadlineTime": "23:59",
-      "minutes": 3,
-      "tags": [
-        "coffee"
-      ],
-      "isFirstCome": false,
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtogpS8OlCVRXD0tSkSKhraArBs2tgusnXUhfwzDNZXR9e_Q/viewform",
-      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
-      "aiSummary": true
-    },
     {
       "id": "gjkimkoo_261231",
       "host": "광주백범기념관",
@@ -531,6 +508,75 @@
       "aiSummary": true
     },
     {
+      "id": "suncheon_news_261231",
+      "host": "순천시",
+      "kind": "설문",
+      "title": "2026년 순천소식지 만족도 설문조사",
+      "prize": "모바일 기프티콘 1만 원 상당",
+      "winners": "50명 추첨",
+      "deadline": "2026-12-31",
+      "deadlineTime": "23:59",
+      "minutes": 3,
+      "tags": [
+        "pay"
+      ],
+      "isFirstCome": false,
+      "url": "https://form.naver.com/response/KR6kMKBvSHQ",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 안내를 확인하고 설문에 답하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "daegu_quiz385_270103",
+      "host": "대구광역시",
+      "kind": "퀴즈",
+      "title": "금주의 퀴즈 제385회 — 빈칸 맞히기",
+      "prize": "모바일 상품권 5,000원 상당",
+      "winners": "정답자 중 추첨",
+      "deadline": "2027-01-03",
+      "deadlineTime": "23:59",
+      "minutes": 1,
+      "tags": [
+        "pay"
+      ],
+      "isFirstCome": false,
+      "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=385",
+      "eligibility": "대한민국 국민 누구나",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "gwangmyeong_dialogue_270108",
+      "host": "광명시",
+      "kind": "설문",
+      "title": "2027년 시민과의 대화 사전 설문조사",
+      "prize": "커피 쿠폰",
+      "winners": "50명 추첨",
+      "deadline": "2027-01-08",
+      "deadlineTime": "18:00",
+      "minutes": 3,
+      "tags": [
+        "coffee"
+      ],
+      "isFirstCome": false,
+      "url": "https://form.naver.com/response/j36IRASjSb",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 안내를 확인하고 설문에 답하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
       "id": "sudal_quiz_270108",
       "host": "수달코리아",
       "kind": "퀴즈",
@@ -597,6 +643,52 @@
         "앱 설치 없음"
       ],
       "howTo": "공식 페이지에서 응모하기를 눌러 부문에 어울리는 전시를 골라 제출하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "gangseo_busan_quiz_270110",
+      "host": "부산광역시 강서구",
+      "kind": "퀴즈",
+      "title": "강서구보 2026년 12월호 퀴즈 이벤트",
+      "prize": "모바일 상품권 2만 원권",
+      "winners": "10명 추첨",
+      "deadline": "2027-01-10",
+      "deadlineTime": "23:59",
+      "minutes": 1,
+      "tags": [
+        "pay"
+      ],
+      "isFirstCome": false,
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScQIb6UnN71x2AaC_bdk8o-SW1N5t51p1eZ_8JB7hKQ-wY2rw/viewform",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "i815_timeline_270122",
+      "host": "독립기념관",
+      "kind": "퀴즈",
+      "title": "웹진 2026 Vol.442 겨울호 — 독립 타임라인을 맞혀라!",
+      "prize": "커피 기프티콘",
+      "winners": "10명 추첨",
+      "deadline": "2027-01-22",
+      "deadlineTime": "23:30",
+      "minutes": 1,
+      "tags": [
+        "coffee"
+      ],
+      "isFirstCome": false,
+      "url": "https://form.naver.com/response/JF5JNqldAvq",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
       "aiSummary": true
     }
   ]

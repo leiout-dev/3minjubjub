@@ -1,533 +1,29 @@
 {
   "version": 1,
-  "dataDate": "2026-12-31",
-  "updatedAt": "2026-12-31T09:37:30+09:00",
+  "dataDate": "2027-01-01",
+  "updatedAt": "2027-01-01T09:45:32+09:00",
   "events": [
     {
-      "id": "gjkimkoo_261231",
-      "host": "광주백범기념관",
-      "kind": "퀴즈",
-      "title": "12월 이달의 나라사랑 퀴즈",
-      "prize": "모바일 문화상품권 5,000원권",
+      "id": "incheon_transit_highlight_270103",
+      "host": "인천교통공사",
+      "kind": "설문",
+      "title": "2026년 Highlight Report 의견 조사",
+      "prize": "스타벅스 모바일 상품권",
       "winners": "10명 추첨",
-      "deadline": "2026-12-31",
-      "deadlineTime": "12:00",
-      "minutes": 2,
-      "tags": [
-        "pay"
-      ],
-      "isFirstCome": false,
-      "url": "https://gjkimkoo.or.kr/bbs/board.php?bo_table=4sub1&wr_id=363",
-      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
-      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "aiSummary": true
-    },
-    {
-      "id": "korail_best_261231",
-      "host": "한국철도공사(코레일)",
-      "kind": "투표",
-      "title": "2026 코레일 베스트 서비스 국민투표",
-      "prize": "아메리카노 기프티콘",
-      "winners": "500명 추첨",
-      "deadline": "2026-12-31",
-      "deadlineTime": "14:00",
+      "deadline": "2027-01-03",
+      "deadlineTime": "23:30",
       "minutes": 3,
       "tags": [
         "coffee"
       ],
       "isFirstCome": false,
-      "url": "https://form.naver.com/response/1sMoU0ZbSt3",
+      "url": "https://form.naver.com/response/3MpgPjaaFIb",
       "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 페이지에서 원하는 항목을 골라 투표하면 참여가 완료돼요.",
-      "aiSummary": true
-    },
-    {
-      "id": "namuk_survey_261231",
-      "host": "국립농업박물관",
-      "kind": "설문",
-      "title": "2026년 문화상품 공모전 선정작 선호도 조사",
-      "prize": "펜슬 파우치",
-      "winners": "50명 추첨",
-      "deadline": "2026-12-31",
-      "deadlineTime": "18:00",
-      "minutes": 3,
-      "tags": [],
-      "isFirstCome": false,
-      "url": "https://form.naver.com/response/HGXHQpO0R8Z",
-      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
       "howTo": "공식 페이지에서 안내를 확인하고 설문에 답하면 참여가 완료돼요.",
-      "aiSummary": true
-    },
-    {
-      "id": "aviation_comment_261231",
-      "host": "국립항공박물관",
-      "kind": "이벤트",
-      "title": "국립항공박물관 홈페이지 오픈 기념 댓글 이벤트",
-      "prize": "투썸플레이스 아메리카노 1잔 모바일 쿠폰",
-      "winners": "100명 추첨",
-      "deadline": "2026-12-31",
-      "deadlineTime": "18:00",
-      "minutes": 1,
-      "tags": [
-        "coffee"
-      ],
-      "isFirstCome": false,
-      "url": "https://www.aviation.or.kr/kor/51/event",
-      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
       "conditions": [
         "회원가입 없음",
         "앱 설치 없음"
       ],
-      "howTo": "공식 페이지에서 축하와 응원의 한마디를 댓글로 남기면 참여가 완료돼요.",
-      "aiSummary": true
-    },
-    {
-      "id": "uniplus_261231",
-      "host": "통일플러스센터",
-      "kind": "설문",
-      "title": "통일플러스센터 홈페이지 2026년도 만족도 설문조사",
-      "prize": "스타벅스 아메리카노(Tall) 모바일 상품권",
-      "winners": "50명 추첨",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "minutes": 3,
-      "tags": [
-        "coffee"
-      ],
-      "isFirstCome": false,
-      "url": "https://naver.me/FRoJwSZS",
-      "eligibility": "통일플러스센터 홈페이지 방문자 대상",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 페이지에서 안내를 확인하고 설문에 답하면 참여가 완료돼요.",
-      "aiSummary": true
-    },
-    {
-      "id": "nabo_quiz_261231",
-      "host": "국회예산정책처",
-      "kind": "퀴즈",
-      "title": "12월 재정퀴즈 — 1문항",
-      "prize": "모바일 커피쿠폰",
-      "winners": "정답자 중 추첨",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "minutes": 2,
-      "tags": [
-        "coffee"
-      ],
-      "isFirstCome": false,
-      "url": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
-      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
-      "aiSummary": true
-    },
-    {
-      "id": "tongsang_quiz_261231",
-      "host": "산업통상부 월간 통상",
-      "kind": "퀴즈",
-      "title": "월간 [통상] 12월 퀴즈 이벤트",
-      "prize": "커피 기프티콘",
-      "winners": "10명 추첨",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "minutes": 3,
-      "tags": [
-        "coffee"
-      ],
-      "isFirstCome": false,
-      "url": "https://forms.gle/XLTfK7MViU1tvqmx5",
-      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
-      "aiSummary": true
-    },
-    {
-      "id": "airkorea_261231",
-      "host": "한국환경공단 에어코리아",
-      "kind": "설문",
-      "title": "2026년 에어코리아 고객만족도 조사",
-      "prize": "GS25 모바일 금액권 5,000원권",
-      "winners": "200명 추첨",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "minutes": 3,
-      "tags": [
-        "pay"
-      ],
-      "isFirstCome": false,
-      "url": "https://www.airkorea.or.kr/web/eventPopup",
-      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 페이지에서 안내를 확인하고 설문에 답하면 참여가 완료돼요.",
-      "aiSummary": true
-    },
-    {
-      "id": "kepco_quiz_261231",
-      "host": "한국전력공사",
-      "kind": "퀴즈",
-      "title": "「전력을 다해 맞혀라! 전력퀴즈」 2차 — 3문항",
-      "prize": "투썸플레이스 아메리카노",
-      "winners": "100명 추첨",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "minutes": 3,
-      "tags": [
-        "coffee"
-      ],
-      "isFirstCome": false,
-      "url": "https://kepcoquiz.kr/",
-      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
-      "aiSummary": true
-    },
-    {
-      "id": "krc_quiz_261231",
-      "host": "한국농어촌공사",
-      "kind": "퀴즈",
-      "title": "웹진 〈흙사랑 물사랑〉 11+12월호 독자마당 퀴즈",
-      "prize": "배달의민족 5만원권·투썸플레이스 5천원권",
-      "winners": "2명·20명 추첨",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "minutes": 2,
-      "tags": [
-        "pay",
-        "coffee"
-      ],
-      "isFirstCome": false,
-      "url": "https://forms.gle/uqd2c3nm3zk1VjXx5",
-      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
-      "aiSummary": true
-    },
-    {
-      "id": "kwdi_quiz_261231",
-      "host": "한국여성정책연구원",
-      "kind": "퀴즈",
-      "title": "성인지통계 12월 퀴즈 이벤트",
-      "prize": "모바일 문화상품권 5,000원 상당",
-      "winners": "30명 추첨",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "minutes": 2,
-      "tags": [
-        "pay"
-      ],
-      "isFirstCome": false,
-      "url": "https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html?menuId=2005104&rootId=2005000",
-      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
-      "aiSummary": true
-    },
-    {
-      "id": "hangeul_game_261231",
-      "host": "국립한글박물관",
-      "kind": "퀴즈",
-      "title": "웹진 〈한박웃음〉 12월호 뒤집어라, 이달의 장면 — 사진 짝 맞추기",
-      "prize": "메가MGC커피 모바일 쿠폰 3,000원권",
-      "winners": "성공자 중 20명 추첨",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "minutes": 2,
-      "tags": [
-        "coffee"
-      ],
-      "isFirstCome": false,
-      "url": "https://www.hangeul.go.kr/webzine/202612/sub3_2.html",
-      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
-      "aiSummary": true
-    },
-    {
-      "id": "sen_edu4all_261231",
-      "host": "서울특별시교육청",
-      "kind": "퀴즈",
-      "title": "「서울, 모두를 위한 기본교육」 공익캠페인 이벤트 3종 — 코너별 응모",
-      "prize": "치킨·케이크·피자·커피 기프티콘",
-      "winners": "3개 코너 합계 495명 추첨",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "minutes": 3,
-      "tags": [
-        "coffee"
-      ],
-      "isFirstCome": false,
-      "url": "https://campaign.daum-kg.net/edu4all",
-      "eligibility": "참여를 희망하는 시민 대상",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 페이지에서 코너를 골라 미션을 풀고 제출하면 참여가 완료돼요.",
-      "aiSummary": true
-    },
-    {
-      "id": "ace_ai_quiz_261231",
-      "host": "한국투자신탁운용 ACE ETF",
-      "kind": "퀴즈",
-      "title": "ACE 미국AI TOP6 Plus 초성 퀴즈 이벤트 — 1문항",
-      "prize": "투썸플레이스 망고생 케이크·애플망고주스R+아메리카노R",
-      "winners": "정답자 중 100명 추첨",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "minutes": 2,
-      "tags": [
-        "coffee"
-      ],
-      "isFirstCome": false,
-      "url": "https://www.aceetf.co.kr/cs/notice/7544",
-      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
-      "aiSummary": true
-    },
-    {
-      "id": "happyedu_winter_261231",
-      "host": "교육부 행복한교육",
-      "kind": "퀴즈",
-      "title": "행복한교육 2026년 겨울호 이벤트 — 빈칸 퀴즈 1문항",
-      "prize": "모바일 상품권",
-      "winners": "정답자 중 추첨",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "minutes": 2,
-      "tags": [
-        "pay"
-      ],
-      "isFirstCome": false,
-      "url": "https://happyedu.moe.go.kr/happy/bbs/selectBoardArticleInfo.do?bbsId=BBSMSTR_000000005200&nttId=14918",
-      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
-      "aiSummary": true
-    },
-    {
-      "id": "cheonan_heung_name_261231",
-      "host": "천안흥타령관(천안박물관)",
-      "kind": "응모",
-      "title": "천안흥타령관 캐릭터 이름 짓기 이벤트",
-      "prize": "배달의민족 상품권 20,000원권·이삭토스트 상품권 5,000원권",
-      "winners": "2명·20명 추첨",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "minutes": 3,
-      "tags": [
-        "pay"
-      ],
-      "isFirstCome": false,
-      "url": "https://form.naver.com/response/8CLfitHlb5c",
-      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 페이지에서 안내를 확인하고 응모하면 참여가 완료돼요.",
-      "aiSummary": true
-    },
-    {
-      "id": "hangeul_news_quiz_261231",
-      "host": "국립한글박물관",
-      "kind": "퀴즈",
-      "title": "웹진 〈한박웃음〉 12월호 참여하기 ① — 소식지 읽고 정답 맞히기",
-      "prize": "네이버페이 포인트 5,000원권",
-      "winners": "정답자 중 20명 추첨",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "minutes": 2,
-      "tags": [
-        "pay"
-      ],
-      "isFirstCome": false,
-      "url": "https://www.hangeul.go.kr/webzine/202612/sub3_1.html",
-      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
-      "aiSummary": true
-    },
-    {
-      "id": "seoul24open_261231",
-      "host": "서울특별시",
-      "kind": "이벤트",
-      "title": "「오늘밤 서울은?」 캠페인 온라인 이벤트 3종",
-      "prize": "치킨·피자 세트 쿠폰, 커피쿠폰, 편의점 상품권 등",
-      "winners": "총 480명 추첨",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "minutes": 3,
-      "tags": [
-        "pay"
-      ],
-      "isFirstCome": false,
-      "url": "https://campaign.daum-kg.net/seoul24open",
-      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 캠페인 페이지에서 이벤트에 참여하고 이름·연락처를 입력하면 완료돼요.",
-      "aiSummary": true
-    },
-    {
-      "id": "incheon_g20_261231",
-      "host": "인천광역시",
-      "kind": "이벤트",
-      "title": "2028 G20 정상회의 인천 유치 응원 서명",
-      "prize": "신세계백화점·이마트 상품권 3만원권·메가MGC커피 (HOT)아메리카노",
-      "winners": "20명·200명 추첨",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "minutes": 2,
-      "tags": [
-        "pay",
-        "coffee"
-      ],
-      "isFirstCome": false,
-      "url": "https://campaign.daum-kg.net/2028g20incheon/m/index.html",
-      "eligibility": "인천의 도약을 응원하는 전 국민 서포터즈 대상",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 캠페인 페이지에서 응원 내용을 작성하고 서명하면 참여가 완료돼요. 카드뉴스 소문내기 이벤트는 별도예요.",
-      "aiSummary": true
-    },
-    {
-      "id": "tsmag_survey_261231",
-      "host": "한국교통안전공단",
-      "kind": "설문",
-      "title": "〈TS매거진〉 2026년 하반기 만족도 조사",
-      "prize": "커피 교환권",
-      "winners": "50명 추첨",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "minutes": 3,
-      "tags": [
-        "coffee"
-      ],
-      "isFirstCome": false,
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSesO5I65gNsFNRFlwjDeIJex6XRyUXTjP3SfHuaXVx3AmhFxA/viewform",
-      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 페이지에서 안내를 확인하고 설문에 답하면 참여가 완료돼요. 경품 발송 이메일은 Gmail 주소로는 응모할 수 없어요.",
-      "aiSummary": true
-    },
-    {
-      "id": "logitech_lift_261231",
-      "host": "로지텍 코리아",
-      "kind": "이벤트",
-      "title": "어쩌다 펭귄 로지텍 LIFT 선물받기 이벤트",
-      "prize": "로지텍 버티컬 마우스 LIFT",
-      "winners": "30명 추첨",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "minutes": 1,
-      "tags": [],
-      "isFirstCome": false,
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdEwKFGSXiJyXzd8LtNxQbs9AMxVdlVvJldF2MKD3a02LbhGQ/viewform",
-      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 페이지에서 안내를 확인하고 응모하면 참여가 완료돼요.",
-      "aiSummary": true
-    },
-    {
-      "id": "mpm_slogan_261231",
-      "host": "인사혁신처",
-      "kind": "응모",
-      "title": "국민추천제 홍보 문구 공모 — 우리가 쓰는 국민추천제 첫 문장",
-      "prize": "커피 쿠폰 1만원 상당·최우수 10만원·우수 5만원 상당 선물",
-      "winners": "165명 추첨·최우수 2점·우수 3점",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "minutes": 3,
-      "tags": [
-        "coffee"
-      ],
-      "isFirstCome": false,
-      "url": "https://naver.me/GprML2S8",
-      "eligibility": "국민 누구나",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 페이지에서 안내를 확인하고 홍보 문구를 작성해 제출하면 참여가 완료돼요.",
-      "aiSummary": true
-    },
-    {
-      "id": "suncheon_news_261231",
-      "host": "순천시",
-      "kind": "설문",
-      "title": "2026년 순천소식지 만족도 설문조사",
-      "prize": "모바일 기프티콘 1만 원 상당",
-      "winners": "50명 추첨",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "minutes": 3,
-      "tags": [
-        "pay"
-      ],
-      "isFirstCome": false,
-      "url": "https://form.naver.com/response/KR6kMKBvSHQ",
-      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
-      "conditions": [
-        "회원가입 없음",
-        "앱 설치 없음"
-      ],
-      "howTo": "공식 페이지에서 안내를 확인하고 설문에 답하면 참여가 완료돼요.",
       "aiSummary": true
     },
     {
@@ -551,6 +47,27 @@
         "앱 설치 없음"
       ],
       "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "klid_initial_quiz_270103",
+      "host": "한국지역정보개발원",
+      "kind": "퀴즈",
+      "title": "웹진 초성 퀴즈 이벤트",
+      "prize": "도미노피자 슈퍼시드&그레인 L + 콜라 1.25L 세트",
+      "winners": "10명 추첨",
+      "deadline": "2027-01-03",
+      "deadlineTime": "23:59",
+      "minutes": 2,
+      "tags": [],
+      "isFirstCome": false,
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSexYEPikhLbbbAys4K_UfFzZ0Aefb_NIMwJ9pQpbVC2iDSvAQ/viewform",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
       "aiSummary": true
     },
     {
@@ -623,6 +140,29 @@
       "aiSummary": true
     },
     {
+      "id": "nodam_plus_270108",
+      "host": "보건복지부·한국건강증진개발원",
+      "kind": "이벤트",
+      "title": "나만의 금연구독 PLUS 찾기 — 간단 테스트 응모",
+      "prize": "LG 스탠바이미 2·CGV 2인 패키지·GS25 모바일 상품권",
+      "winners": "총 41명 추첨",
+      "deadline": "2027-01-08",
+      "deadlineTime": "23:59",
+      "minutes": 2,
+      "tags": [
+        "pay"
+      ],
+      "isFirstCome": false,
+      "url": "https://nodam.kr/plus/",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "howTo": "공식 페이지에서 간단한 질문에 답하고 이름과 연락처를 등록하면 참여가 완료돼요.",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "aiSummary": true
+    },
+    {
       "id": "mmca_awards_270110",
       "host": "국립현대미술관",
       "kind": "투표",
@@ -669,6 +209,27 @@
       "aiSummary": true
     },
     {
+      "id": "yongsan_spotdiff_270112",
+      "host": "서울특별시 용산구",
+      "kind": "이벤트",
+      "title": "용산구소식 2027년 1월호 다른 그림 찾기",
+      "prize": "기프티콘",
+      "winners": "10명 추첨",
+      "deadline": "2027-01-12",
+      "deadlineTime": "23:59",
+      "minutes": 2,
+      "tags": [],
+      "isFirstCome": false,
+      "url": "https://www.yongsannews.com/vol603/sub16.html",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "howTo": "공식 페이지에서 다른 그림 3개를 찾고 응모 정보를 입력하면 참여가 완료돼요.",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "aiSummary": true
+    },
+    {
       "id": "i815_timeline_270122",
       "host": "독립기념관",
       "kind": "퀴즈",
@@ -689,6 +250,98 @@
         "앱 설치 없음"
       ],
       "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
+      "aiSummary": true
+    },
+    {
+      "id": "icouncil_survey_270130",
+      "host": "인천광역시의회",
+      "kind": "설문",
+      "title": "「인천의정소식」166호 독자 설문조사",
+      "prize": "커피 기프티콘",
+      "winners": "독자 후기 게재 시 제공",
+      "deadline": "2027-01-30",
+      "deadlineTime": "00:00",
+      "minutes": 3,
+      "tags": [
+        "coffee"
+      ],
+      "isFirstCome": false,
+      "url": "https://www.icouncil.go.kr/main/vote/voteApplyForm.do?vote_seq=100",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "howTo": "공식 페이지에서 안내를 확인하고 설문에 답하면 참여가 완료돼요.",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "aiSummary": true
+    },
+    {
+      "id": "kca_media_quiz77_270131",
+      "host": "한국방송통신전파진흥원(KCA)",
+      "kind": "퀴즈",
+      "title": "<미디어 이슈 & 트렌드> 77호 퀴즈 이벤트",
+      "prize": "커피 기프티콘",
+      "winners": "30명 추첨",
+      "deadline": "2027-01-31",
+      "deadlineTime": "23:59",
+      "minutes": 2,
+      "tags": [
+        "coffee"
+      ],
+      "isFirstCome": false,
+      "url": "https://form.naver.com/response/6WbAiHeF2vl",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "aiSummary": true
+    },
+    {
+      "id": "nibr_biowebzine_quiz_270226",
+      "host": "국립생물자원관",
+      "kind": "퀴즈",
+      "title": "2026 생물지기 겨울호 이모지 퀴즈",
+      "prize": "컬쳐랜드 전국편의점 금액권 2만원권",
+      "winners": "15명 추첨",
+      "deadline": "2027-02-26",
+      "deadlineTime": "23:59",
+      "minutes": 1,
+      "tags": [
+        "pay"
+      ],
+      "isFirstCome": false,
+      "url": "https://ehistory.cafe24.com/wp/bio202612/",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "aiSummary": true
+    },
+    {
+      "id": "khmc_propose_quiz_270226",
+      "host": "경희의료원",
+      "kind": "퀴즈",
+      "title": "웹진 《프러포즈》 2026 겨울호 퀴즈&독자 후기",
+      "prize": "커피 세트 모바일 상품권",
+      "winners": "추첨",
+      "deadline": "2027-02-26",
+      "deadlineTime": "23:59",
+      "minutes": 3,
+      "tags": [
+        "coffee"
+      ],
+      "isFirstCome": false,
+      "url": "https://ehistory.cafe24.com/wp/propose_vol460/",
+      "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
+      "howTo": "공식 페이지에서 퀴즈에 답하고 독자 후기를 남기면 참여가 완료돼요.",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
       "aiSummary": true
     }
   ]

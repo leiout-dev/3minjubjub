@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "dataDate": "2027-01-01",
-  "updatedAt": "2027-01-01T09:45:32+09:00",
+  "dataDate": "2027-01-02",
+  "updatedAt": "2027-01-02T09:42:57+09:00",
   "events": [
     {
       "id": "incheon_transit_highlight_270103",
@@ -292,6 +292,29 @@
       "url": "https://form.naver.com/response/6WbAiHeF2vl",
       "eligibility": "참여 대상은 공식 공지를 확인해 주세요",
       "howTo": "공식 페이지에서 퀴즈를 풀고 제출하면 참여가 완료돼요.",
+      "conditions": [
+        "회원가입 없음",
+        "앱 설치 없음"
+      ],
+      "aiSummary": true
+    },
+    {
+      "id": "kbch_biosafety_quiz_270131",
+      "host": "한국바이오안전성정보센터",
+      "kind": "퀴즈",
+      "title": "《바이오세이프티》 27권 6호 바이오 퀴즈 이벤트",
+      "prize": "아메리카노 Tall 교환권",
+      "winners": "구독자 30명 추첨",
+      "deadline": "2027-01-31",
+      "deadlineTime": "23:59",
+      "minutes": 3,
+      "tags": [
+        "coffee"
+      ],
+      "isFirstCome": false,
+      "url": "https://kbchwebzine.or.kr/272",
+      "eligibility": "웹진 구독자 대상이며, 참여 시 웹진 구독 신청에 이메일이 활용돼요",
+      "howTo": "공식 웹진에서 퀴즈 정답을 확인하고 네이버 폼으로 제출하면 참여가 완료돼요.",
       "conditions": [
         "회원가입 없음",
         "앱 설치 없음"
